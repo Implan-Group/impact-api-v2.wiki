@@ -9,14 +9,14 @@ This wiki documents the functionality, formats, and functions of that API and as
 > Click on the `> Pages` dropdown above the table-of-contents and it will appear.
 
 ## ℹ️ API Endpoint Information
-The API is available at [https://api.implan.com] -- all endpoints are listed as relative paths from this root.
-Impact Api v2-specific Endpoints will start with `/impact-api/v2`.
+The API is available at (https://api.implan.com) -- all endpoints are listed as relative paths from this root.  
+Impact Api v2-specific Endpoints will start with `/impact-api/v2`.  
 
 ## 🏤 [Postman](https://www.postman.com/) Collection
-One of the best resources for accessing and understanding the API is with the provided [Postman](https://www.postman.com/) collection [HERE](???).
+One of the best resources for accessing and understanding the API is with the provided [Postman](https://www.postman.com/) collection [HERE](???).  
 
 ## 📖 [OpenAPI](https://www.openapis.org/)
-There is also an OpenAPI v3.1 Specification available for the Endpoints [HERE](???).
+There is also an OpenAPI v3.1 Specification available for the Endpoints [HERE](???).  
 
 ---
 
