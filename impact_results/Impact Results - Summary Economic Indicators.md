@@ -15,15 +15,15 @@
 > `GET /impact-api/v2/impact-results/summary-economic-indicators`
 > ```json
 > {
-  "runId": 22096,
-  "dollarYear": 2026,
-  "groups": ["Old Oregon G"],
-  "models": ["Oregon", "Wisconsin"],
-  "events": null,
-  "eventTags": ["Food"],
-  "impactTypes": ["Direct", "Indirect", "Induced"],
-  "fileType": "csv",
-}
+> "runId": 22096,
+>  "dollarYear": 2026,
+>  "groups": ["Old Oregon G"],
+>  "models": ["Oregon", "Wisconsin"],
+>  "events": null,
+>  "eventTags": ["Food"],
+>  "impactTypes": ["Direct", "Indirect", "Induced"],
+>  "fileType": "csv",
+> }
 > ```
 
 #### 📥 Response

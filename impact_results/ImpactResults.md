@@ -8,7 +8,8 @@ In order to make it possible to download extremely large amounts of data, the Im
 There are currently 4 different Impact Result Reports available
 
 > [!NOTE]
-> All these reports work for US, Canadian, and International regions.
+> All these reports work for US, Canadian, and International regions.  
+> See individual reports for information about the differences in the outputs.
 
 1. [[Impact Results - Summary Economic Indicators]]
 2. [[]]
@@ -34,7 +35,7 @@ These parameters help control which data is included in the results.
 | fileType    | body     | string?   | Optional specifier for how the Results will be formatted.               |
 
 - `runId` - Can be found with [Impact Api v1 - Impacts](https://github.com/Implan-Group/api/wiki/Impacts) or as the first of two numbers in the URL in Implan Cloud's Results page.
-	- ![Pasted image 20260512081121.png](Example) - The **RunId** is `606865`.
+	- ![Results Url Example](images/results_url_example.png) - The **RunId** is `606865`.
 - `year` - Must be between `1997` and `2060`, defaults to the current year.
 - `fileType` - Must be **one** of `csv`, `json`, or `parquet` - defaults to `csv`.
 	- This controls the format of the output file, but the data contained within will always be consistent.
