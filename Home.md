@@ -9,7 +9,7 @@ This wiki documents the functionality, formats, and functions of that API and as
 > Click on the `> Pages` dropdown above the table-of-contents and it will appear.
 
 ## ℹ️ API Endpoint Information
-The API is available at (https://api.implan.com) -- all endpoints are listed as relative paths from this root.  
+The API is available at https://api.implan.com -- all endpoints are listed as relative paths from this root.  
 Impact Api v2-specific Endpoints will start with `/impact-api/v2`.  
 
 ## 🏤 [Postman](https://www.postman.com/) Collection
