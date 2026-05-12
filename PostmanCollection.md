@@ -1,19 +1,18 @@
 # [Postman](https://www.postman.com/) Collection
 
-The Postman collection is named `Impact Api v2.postman_collection.json` and is located in the root of the [GitHub Repository](https://github.com/Implan-Group/impact-api-v2).
+A [Postman Collection](https://learning.postman.com/docs/collections/collections-overview) is provided [Here](https://github.com/Implan-Group/impact-api-v2/Impact Api v2.postman_collection.json) that contains all of the endpoints listed in this wiki.
+
+---
 
 ## Authorization
-The Postman collection comes preconfigured for JWT Bearer Authorization.  
-Simply create a Postman environment with the correct variables (see below) and the Collection's Pre-request Script will automatically fetch and refresh the token.
+The collection comes preconfigured for JWT Bearer Authorization (see the Collection's Scripts tab, Pre-request).  
 
-### Environments
+In order to use this script, the selected [Postman Environment](https://learning.postman.com/docs/sending-requests/variables/managing-environments) must contain a few variables:
 
-Add an Impact Api v2 Environment in Postman with the following information:
-
-| Variable      | Value                                |
-| ------------- | ------------------------------------ |
-| `baseUrl`     | https://api.implan.com               |
-| `tokenUrl`    | https://api.implan.com/auth          |
-| `username`    | **Insert your IMPLAN username here** |
-| `password`    | **Insert your IMPLAN password here** |
-| `bearerToken` | *(Leave this blank)*                 |
+| Variable      | Value                                | Notes                                                     |
+| ------------- | ------------------------------------ | --------------------------------------------------------- |
+| `baseUrl`     | https://api.implan.com               | This is the root url for all IMPLAN API requests.         |
+| `tokenUrl`    | https://api.implan.com/auth          | This is the url used for all [[Auth]] requests. |
+| `username`    | **Insert your IMPLAN username here** |                                                           |
+| `password`    | **Insert your IMPLAN password here** |                                                           |
+| `bearerToken` | *(Leave this blank)*                 |                                                           |
