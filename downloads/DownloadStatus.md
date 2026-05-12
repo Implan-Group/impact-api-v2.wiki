@@ -1,9 +1,9 @@
-|To retrieve the status of a Download, you call this endpoint with a valid [[Glossary#`DownloadCode`]] and it will return information about the download's status.
+To retrieve the status of a Download, you call this endpoint with a valid [[Glossary#DownloadCode]] and it will return information about the download's status.
 
 
-## `{{baseUrl}}/impact-api/v2/downloads/status?downloadCode={{downloadCode}}`
+## `/impact-api/v2/downloads/status?downloadCode={{downloadCode}}`
 
-- A valid [[Glossary#`DownloadCode`]] must be passed in the Query Path.
+- A valid [[Glossary#DownloadCode]] must be passed in the Query Path.
 - If the code is invalid or you do not have access to the download, an error status will be returned.
 - The result contains status information about the download:
 

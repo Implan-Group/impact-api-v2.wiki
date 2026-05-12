@@ -10,21 +10,10 @@ There are currently 4 different Impact Result Reports available
 > [!NOTE]
 > All these reports work for US, Canadian, and International regions.
 
-### Summary Economic Indicators
-- https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
-- `{{baseUrl}}/impact-api/v2/impact-results/summary-economic-indicators`
-
-### Detailed Economic Indicators
-- https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
-- `{{baseUrl}}/impact-api/v2/impact-results/detailed-economic-indicators`
-
-### Summary Taxes
-- https://support.implan.com/hc/en-us/articles/18626179073179-Tax-Results
-- `{{baseUrl}}/impact-api/v2/impact-results/summary-taxes`
-
-### Detailed Taxes
-- https://support.implan.com/hc/en-us/articles/18626179073179-Tax-Results
-- `{{baseUrl}}/impact-api/v2/impact-results/detailed-taxes`
+1. [[Impact Results - Summary Economic Indicators]]
+2. [[]]
+3. [[]]
+4. [[]]
 
 ---
 
@@ -45,7 +34,7 @@ These parameters help control which data is included in the results.
 | fileType    | body     | string?   | Optional specifier for how the Results will be formatted.               |
 
 - `runId` - Can be found with [Impact Api v1 - Impacts](https://github.com/Implan-Group/api/wiki/Impacts) or as the first of two numbers in the URL in Implan Cloud's Results page.
-	- ![[Pasted image 20260512081121.png]] - The **RunId** is `606865`.
+	- ![Pasted image 20260512081121.png](Example) - The **RunId** is `606865`.
 - `year` - Must be between `1997` and `2060`, defaults to the current year.
 - `fileType` - Must be **one** of `csv`, `json`, or `parquet` - defaults to `csv`.
 	- This controls the format of the output file, but the data contained within will always be consistent.
