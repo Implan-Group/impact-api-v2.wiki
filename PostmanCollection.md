@@ -18,3 +18,5 @@ In order to use this script, the selected [Postman Environment](https://learning
 | `bearerToken` | *leave blank*               | When the JWT is automatically fetched it will be stored here. |
 
 You may want to set `username`, `password`, and `bearerToken` as _sensitive._
+
+Once you have set up this Environment, all requests from this collection will automatically retrieve a new JWT whenever the old one is missing or expired and then cache that token for re-use.

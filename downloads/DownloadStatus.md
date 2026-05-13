@@ -27,7 +27,7 @@ To retrieve the status of a Download, you call this endpoint with a valid [[Glos
 This is what a request looks like when the download is still in progress:
 ```json
 {
-    "downloadCode": "P1A6ZJS4",
+    "downloadCode": "P1A6ZJS1",
     "updateDate": "2026-05-13T17:23:13",
     "progress": "Processing",
     "details": null,
@@ -40,7 +40,7 @@ This is what a request looks like when the download is still in progress:
 And when it has completed:
 ```json
 {
-    "downloadCode": "P1A6ZJS4",
+    "downloadCode": "P1A6ZJS1",
     "updateDate": "2026-05-13T17:23:14",
     "progress": "Completed",
     "details": null,
