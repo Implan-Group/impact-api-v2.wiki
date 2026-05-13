@@ -19,3 +19,32 @@ To retrieve the status of a Download, you call this endpoint with a valid [[Glos
 
   > [!NOTE]
   > Any given `presignedUrl` remains valid for 15 minutes after generation. If the report has expired, simply hit this endpoint again with the same DownloadCode and a new one will be generated for you -- no need to rerun the report!
+  
+
+### Examples:
+
+This is what a request looks like when the download is still in progress:
+```json
+{
+    "downloadCode": "P1A6ZJS4",
+    "updateDate": "2026-05-13T17:23:13",
+    "progress": "Processing",
+    "details": null,
+    "fileType": "Csv",
+    "rowsAffected": null,
+    "presignedUrl": null
+}
+```
+
+And when it has completed:
+```json
+{
+    "downloadCode": "P1A6ZJS4",
+    "updateDate": "2026-05-13T17:23:14",
+    "progress": "Completed",
+    "details": null,
+    "fileType": "Csv",
+    "rowsAffected": 7,
+    "presignedUrl": "https://s3-implan-int-largedownloads.s3.us-east-1.amazonaws.com/P1A6ZJS4_000........."
+}
+```

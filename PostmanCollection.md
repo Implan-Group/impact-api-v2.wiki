@@ -9,10 +9,10 @@ The collection comes preconfigured for JWT Bearer Authorization (see the Collect
 
 In order to use this script, the selected [Postman Environment](https://learning.postman.com/docs/sending-requests/variables/managing-environments) must contain a few variables:
 
-| Variable      | Value                                | Notes                                                     |
-| ------------- | ------------------------------------ | --------------------------------------------------------- |
-| `baseUrl`     | https://api.implan.com               | This is the root url for all IMPLAN API requests.         |
-| `tokenUrl`    | https://api.implan.com/auth          | This is the url used for all [[Auth]] requests. |
-| `username`    | **Insert your IMPLAN username here** |                                                           |
-| `password`    | **Insert your IMPLAN password here** |                                                           |
-| `bearerToken` | *(Leave this blank)*                 |                                                           |
+| Variable      | Value                                | Notes                                                         |
+| ------------- | ------------------------------------ | ------------------------------------------------------------- |
+| `baseUrl`     | https://api.implan.com               | This is the root url for all IMPLAN API requests.             |
+| `tokenUrl`    | https://api.implan.com/auth          | This is the url used for all [[Auth]] requests.               |
+| `username`    | **Insert your IMPLAN username here** | This is the same Username you use to login to IMPLAN Cloud.   |
+| `password`    | **Insert your IMPLAN password here** | This is the same Password you use to login to IMPLAN Cloud.   |
+| `bearerToken` | *(Leave this blank)*                 | When the JWT is automatically fetched it will be stored here. |
