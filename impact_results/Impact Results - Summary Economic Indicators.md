@@ -6,7 +6,8 @@
 
 > [!NOTE]
 > This endpoint works for US, Canadian, and International reports and the results are the same regardless of region.
- 
+
+---
 
 ### `GET {{baseUrl}}/impact-api/v2/impact-results/summary-economic-indicators`
 

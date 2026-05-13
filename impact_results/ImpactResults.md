@@ -12,9 +12,9 @@ There are currently 4 different Impact Result Reports available
 > See individual reports for information about the differences in the outputs.
 
 1. [[Impact Results - Summary Economic Indicators]]
-2. [[]]
-3. [[]]
-4. [[]]
+2. [[Impact Results - Detailed Economic Indicators]]
+3. [[Impact Results - Summary Taxes]]
+4. [[Impact Results - Detailed Taxes]]
 
 ---
 

@@ -5,10 +5,11 @@
 > The results of this endpoint are in a different format than the `Detailed Economic Indicators` from `Api V1` and are identical to the new `v2` reports in IMPLAN Cloud.
 
 > [!NOTE]
-> This endpoint works for US, Canadian, and International reports -- **however**, the output format of the reports will differ:
-> `US+INTL`: Contains the data columns `output`, `employment`, `wage_and_salary_employment`, `proprietor_employment`, `employee_compensation`, `proprietor_income`, `taxes_on_production_and_imports`, and `other_property_income`
-> `CAN`: Contains the data columns `output`, `employment`, `wage_and_salary_employment`, `gross_mixed_income`, `employee_compensation`, `proprietor_income`, `other_taxes_on_production_net_of_subsidies`, and `gross_operating_surplus`
+> This endpoint works for US, Canadian, and International reports -- **however**, the output format of the reports will differ:  
+> `US+INTL`: Contains the data columns `output`, `employment`, `wage_and_salary_employment`, `proprietor_employment`, `employee_compensation`, `proprietor_income`, `taxes_on_production_and_imports`, and `other_property_income`.  
+> `CAN`: Contains the data columns `output`, `employment`, `wage_and_salary_employment`, `gross_mixed_income`, `employee_compensation`, `proprietor_income`, `other_taxes_on_production_net_of_subsidies`, and `gross_operating_surplus`.  
 
+---
 
 ### `GET {{baseUrl}}/impact-api/v2/impact-results/detailed-economic-indicators`
 

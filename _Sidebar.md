@@ -3,7 +3,15 @@
 
 - [[Home]]
 
+- [[Auth]]
+- [[Requests]]
+- [[Responses]]
+
 - [Impact Results](ImpactResults)
+	- [Summary Economic Indicators](impact_results/Impact Results - Summary Economic Indicators)
+	- [Detailed Economic Indicators](impact_results/Impact Results - Detailed Economic Indicators)
+	- [Summary Taxes](impact_results/Impact Results - Summary Taxes)
+	- [Detailed Taxes](impact_results/Impact Results - Detailed Taxes)
 
 - [Downloads](Downloads)
 
