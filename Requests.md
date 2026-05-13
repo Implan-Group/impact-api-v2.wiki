@@ -1,17 +1,17 @@
 # 📤 API Requests
 
 > [!WARNING]
-> **Requirements** -- all requests to `api.implan.com` must meet the following criteria or they will be rejected:
-> - Use the [HTTPS](https://en.wikipedia.org/wiki/HTTPS) endpoint at https://api.implan.com
-> - All text must be valid `utf-8`.
-> - Headers
-> 	- `Authentication`
-> 		- Must be a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) token from [[Auth]] in the form `Bearer {token}`
-> 	- `User-Agent`
-> 		- Must be a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) from a browser _or_ an identifier for your script/application.
-> 	- `Content-Type`
-> 		- Must be `application/json`
+> All requests to `Impact Api v2` must meet the following criteria or they will be rejected.
 
+- Use [HTTPS](https://en.wikipedia.org/wiki/HTTPS) with https://api.implan.com.
+- Encode all text as [UTF-8](https://en.wikipedia.org/wiki/UTF-8).
+- Include the following headers:
+	- `Authentication`
+		- Must be a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) token from [[Auth]] in the form `Bearer {token}`.
+	- `User-Agent`
+		- Must be a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) from a browser _or_ an identifier for your script/application.
+	- `Content-Type`
+		- Must be `application/json`, as that is the only content type ever accepted.
 
 > [!CAUTION]
 > All request routes are **case-sensitive**!

@@ -3,7 +3,7 @@ To retrieve the status of a Download, you call this endpoint with a valid [[Glos
 
 ## `/impact-api/v2/downloads/status?downloadCode={{downloadCode}}`
 
-- A valid [[Glossary#DownloadCode]] must be passed in the Query Path.
+- A valid DownloadCode must be passed in the Query Path.
 - If the code is invalid or you do not have access to the download, an error status will be returned.
 - The result contains status information about the download:
 
@@ -18,7 +18,8 @@ To retrieve the status of a Download, you call this endpoint with a valid [[Glos
 | presignedUrl | string?  | Once the download is completed, this will contain the URL of the report.                   |
 
   > [!NOTE]
-  > Any given `presignedUrl` remains valid for 15 minutes after generation. If the report has expired, simply hit this endpoint again with the same DownloadCode and a new one will be generated for you -- no need to rerun the report!
+  > Any given `presignedUrl` remains valid for 15 minutes after generation.  
+  > If the report has expired, simply hit this endpoint again with the same DownloadCode and a new `presignedUrl` will be generated for you -- no need to rerun the report!
   
 
 ### Examples:
@@ -45,6 +46,6 @@ And when it has completed:
     "details": null,
     "fileType": "Csv",
     "rowsAffected": 7,
-    "presignedUrl": "https://s3-implan-int-largedownloads.s3.us-east-1.amazonaws.com/P1A6ZJS4_000........."
+    "presignedUrl": "https://s3-implan.s3.us-east.amazonaws.com/P1A6ZJS4_000........."
 }
 ```

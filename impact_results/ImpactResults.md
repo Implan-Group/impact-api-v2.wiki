@@ -5,7 +5,7 @@ In order to make it possible to download extremely large amounts of data, the Im
 
 ## Impact Reports
 
-There are currently 4 different Impact Result Reports available
+There are currently 4 different Impact Result Reports available:
 
 > [!NOTE]
 > All these reports work for US, Canadian, and International regions.  
@@ -43,7 +43,7 @@ These parameters help control which data is included in the results.
 For `groups`, `models`, `events`, `eventTags`, and `impactTypes`:
 - Pass `null` in order to do no filtering.
 - If you pass in an empty array `[]`, no results will be returned.
-- You may specify one or more items in the array, all specified items will be what is returned.
+- You may specify one or more items in the array, all specified items are inclusive matches on what records will be returned.
 - For `groups` and `models`, you do not have to (but can) include the year in parenthesis after the name.
 	- _e.g. _ `Oregon Group` or `Oregon Group (2026)` will both work.
 - The valid `impactTypes` are `Direct`, `Indirect`, and `Induced`.

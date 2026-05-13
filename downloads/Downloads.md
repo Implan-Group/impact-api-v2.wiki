@@ -1,11 +1,16 @@
-# Impact Api v2 - Downloads
+# `Impact Api v2` - Downloads
 
-In order to return all the results of a report regardless of the amount of data contained within, the process of downloading information from IMPLAN has changed for Impact Api v2.
+To solve the problem of waiting for extremely large downloads to complete causing timeouts, a new asynchronous Downloads process has been created.  
 
-## Steps:
-1. Choose one of the reports in [[ImpactResults]], ensure that you have filled out the body of the request correctly, and submit it.
-	- If any of the parameters were incorrect, a `4XX` or `5XX` response will explain which ones were wrong.
-2. The endpoint will return a `200 OK` along with a [[Glossary#DownloadCode]] that you will use to retrieve the status of the download.
-3. Use the Download Code with the [[DownloadStatus]] endpoint to wait for it to complete.
-4. Once the status returns a `Completed`, a `presignedUrl` will be provided to download the report.
-	- Copy this link into any browser to download the file.
+All report downloads from `Impact Api v2` follow this exact process:
+
+1. Look at the endpoint for the report you want to download (such as one from [[ImpactResults]]).
+2. That endpoint will detail what parameters you need to submit with the request (as a JSON body).
+3. Submit your request with all required parameters to that endpoint.
+	- If any of the parameters were invalid, a `4XX` response will be returned that explained which ones and why.
+4. If the parameters are all valid, a `200 OK` will be returned along with a string [Download Code](Glossary#DownloadCode).
+5. Take that code to the [Download Status](DownloadStatus) endpoint and follow the instructions there on how to submit that Code.
+6. Wait until the status returns `Completed` and use the `presignedUrl` to download the generated report.
+	- You can enter the `url` into a web browser to download the file.
+	- You can use [curl](https://curl.se/) with `curl -L -O "{presignedUrl}"`
+	- Almost all languages that can send REST requests also have a way to download a file from an `url`.
