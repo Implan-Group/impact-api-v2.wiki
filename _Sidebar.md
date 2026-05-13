@@ -8,10 +8,10 @@
 - [[Responses]]
 
 - [Impact Results](ImpactResults)
-	- [Summary Economic Indicators](Impact Results - Summary Economic Indicators)
-	- [Detailed Economic Indicators](Impact Results - Detailed Economic Indicators)
-	- [Summary Taxes](Impact Results - Summary Taxes)
-	- [Detailed Taxes](Impact Results - Detailed Taxes)
+	- [Summary Economic Indicators](<Impact Results - Summary Economic Indicators>)
+	- [Detailed Economic Indicators](<Impact Results - Detailed Economic Indicators>)
+	- [Summary Taxes](<Impact Results - Summary Taxes>)
+	- [Detailed Taxes](<Impact Results - Detailed Taxes>)
 
 - [Downloads](Downloads)
 	- [Download Status](DownloadStatus)
