@@ -1,6 +1,6 @@
 # [Postman](https://www.postman.com/) Collection
 
-A [Postman Collection](https://learning.postman.com/docs/collections/collections-overview) is provided [Here](https://github.com/Implan-Group/impact-api-v2/Impact Api v2.postman_collection.json) that contains all of the endpoints listed in this wiki.
+A [Postman Collection](https://learning.postman.com/docs/collections/collections-overview) is provided [Here](<https://github.com/Implan-Group/impact-api-v2/Impact Api v2.postman_collection.json>) that contains all of the endpoints listed in this wiki.
 
 ---
 
